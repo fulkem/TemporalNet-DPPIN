@@ -1,0 +1,15 @@
+{
+  "protocol": "cycle1_train_cycle2_validation_cycle3_test_v1",
+  "graph_interpretation": "DPPIN edges are expression-derived, not physical interaction transitions",
+  "goal": "degree-matched annotation enrichment of full minus no_topology disappearing FP",
+  "test_target": 32,
+  "annotation_sha256": "bea6d4453bb47db293d9103b73866801fe8e341975e5f8b5f3ca42053098d089",
+  "annotation_source": "references/annotations/YEAST-mod.gaf.gz",
+  "n_permutations": 1999,
+  "source_networks": [
+    "causal"
+  ],
+  "background": "all protein endpoints in static-PPI eligible pairs per network, with curated GO coverage",
+  "independence": "network sources share expression time-series; p/q descriptive and network-local",
+  "result_rows": 9322
+}

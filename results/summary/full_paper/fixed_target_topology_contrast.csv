@@ -1,0 +1,3 @@
+model,fixed_target_contrast_original_minus_hybrid,bootstrap_low,bootstrap_high,datasets_original_greater
+GCNGRU,0.00823794052974963,0.0013425689097934334,0.014971208623851833,10
+GATGRU,0.011178609174788934,0.005136888381103638,0.01716511226727569,9

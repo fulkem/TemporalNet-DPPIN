@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=78.1,<79"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dppin-temporal-benchmark"
+version = "3.2.0"
+description = "Construction-aware temporal PPI network evaluation"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "numpy==2.5.4",
+    "scipy==1.18.1",
+    "scikit-learn==1.9.1",
+    "torch==2.7.1",
+    "torch-geometric==2.7.0",
+]
+
+[project.optional-dependencies]
+reference = [
+    "torch-geometric-temporal==0.56.2",
+    "PyYAML==6.0.3",
+]
+plots = [
+    "matplotlib==3.11.2",
+    "pandas==3.1.0",  # verified VALAR figure-generation environment (2026-11-08)
+]
+test = [
+    "pytest==9.1.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["dppin*"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+testpaths = ["tests"]

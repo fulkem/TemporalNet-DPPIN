@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+logs/
+references/upstream/
+*.pt
+*.pth
+*.npz
+*.zip
+*.gaf.gz
+results_*/
+
+# Generated/downloaded data and local build artifacts
+data/
+*.egg-info/
+build/
+dist/
+.coverage
+.ruff_cache/
+
+# Local upstream fetch metadata (recorded copy lives under provenance/)
+/references/author_revisions.json

@@ -1,0 +1,85 @@
+{
+  "archive_name": "TemporalNet_DPPIN_research.zip",
+  "archive_SHA256": "9375183585c5d5a9707eff2202a9a0c815a17817493d8715e16c6e53c85d2679",
+  "source_result_counts": {
+    "baseline": 720,
+    "full_neural": 756,
+    "training_matched_masks": 648
+  },
+  "source_uploaded_archive_best_pt_count": 0,
+  "data_reuse_statement": "12 static PPI sources use the same GSE3431 expression measurements",
+  "files": {
+    "MANUSCRIPT_READY_ANALYSIS.md": {
+      "sha256": "711c33b412d20ed37c084e750f04bdca5e4d48a32bf8853ee7725a83a4f1018a",
+      "bytes": 18298
+    },
+    "all_models_AP.csv": {
+      "sha256": "6f50a60abdfb4b29d82312c057864450d55d8f8bbc09d934e075e0647b7507ee",
+      "bytes": 8681
+    },
+    "audit_status.json": {
+      "sha256": "cc4f35adb47dac48860df3b01c977a65a9fc8a01e2695b8491f2743da94eb2ad",
+      "bytes": 1050
+    },
+    "figures/figure_1_seven_models_AP.png": {
+      "sha256": "e27cf65c1a918b2dc09ecdccb60f01b6a472f8dbb5293f453050b803b4a77a83",
+      "bytes": 188344
+    },
+    "figures/figure_1_seven_models_AP.svg": {
+      "sha256": "deed87608a46fa2f647dc652553909f45bccf74620b421244592214d03dcbfd5",
+      "bytes": 19252
+    },
+    "figures/figure_2_phase_performance.png": {
+      "sha256": "b5529f7dfa52da9b0ddb590f0f223553c2191a5a885cabbb25e0a0605b9c669e",
+      "bytes": 348014
+    },
+    "figures/figure_2_phase_performance.svg": {
+      "sha256": "3054a52871a8769f71709c0307b81c796ecfc8ff9a8bcd0c86af1fea103c3c31",
+      "bytes": 19743
+    },
+    "figures/figure_3_training_matched_channels.png": {
+      "sha256": "aab203eb623aa38f8eff9369feccb1a03c0a4b4a5f1de1cc57912c0ac450a89a",
+      "bytes": 84083
+    },
+    "figures/figure_3_training_matched_channels.svg": {
+      "sha256": "1322828634856f3f7a05bffe8668fcc6fe71084f08752bd335a09ac7f78fa804",
+      "bytes": 12944
+    },
+    "figures/figure_4_phase_relative_advantage.png": {
+      "sha256": "d4fae2648c7352c10178f002ad481ab091b940723657bb3951e7996d4da28383",
+      "bytes": 124108
+    },
+    "figures/figure_4_phase_relative_advantage.svg": {
+      "sha256": "4933599333db65d7f8b812514d5a6f9a493d488e43ac800090ad662f5d424f64",
+      "bytes": 18013
+    },
+    "fixed_target_topology_contrast.csv": {
+      "sha256": "dd6f812e9569f756091e35966fc9e0f3f1c9a59a40317c27db1392ac621ad268",
+      "bytes": 252
+    },
+    "matched_information_ablation.csv": {
+      "sha256": "ca528878d1d45da5ad552b830dc585f49d94c19b60a9ae5b96a2cdcfe0c02559",
+      "bytes": 1784
+    },
+    "model_provenance.csv": {
+      "sha256": "bd3c1fef20d1e3348df3fa817fdc752a39878e60673e0e476b9dc854b1d88e5a",
+      "bytes": 889
+    },
+    "neural_vs_seasonal.csv": {
+      "sha256": "54a37a65757a421d3e2158a35bbec911d18333390adec451b793ed790d21febc",
+      "bytes": 4798
+    },
+    "phase_all_models.csv": {
+      "sha256": "5faa344f9636745afd8bf38628f63aaf05b2fa752bbb5adfa6c7bda03406af44",
+      "bytes": 56470
+    },
+    "phase_matched_information_effects.csv": {
+      "sha256": "ba52e9156608a1dd51c9a4afcebf0fad2d6df454787572c59850b17a05d7dc05",
+      "bytes": 22761
+    },
+    "phase_with_biology.csv": {
+      "sha256": "1e41167fbf8929447ce9797636430a095919d0fc99220077a1295ecdb9594253",
+      "bytes": 94345
+    }
+  }
+}

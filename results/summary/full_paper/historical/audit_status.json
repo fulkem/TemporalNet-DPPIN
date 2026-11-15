@@ -1,0 +1,41 @@
+{
+  "protocol": "cycle1_train_cycle2_validation_cycle3_test_v1",
+  "record_counts": {
+    "baseline": 720,
+    "reference": 324,
+    "paper_port": 216,
+    "composite": 216,
+    "controls": 648
+  },
+  "total_records": 2124,
+  "models": [
+    "GCNGRU",
+    "GATGRU",
+    "GConvGRU",
+    "EvolveGCNH",
+    "EvolveGCNO",
+    "DySAT",
+    "VGRNN"
+  ],
+  "n_static_data_sources": 12,
+  "n_independent_metabolic_time_series": 1,
+  "checkpoints_in_uploaded_zip": 0,
+  "outputs": [
+    "all_models_AP.csv",
+    "fixed_target_topology_contrast.csv",
+    "matched_information_ablation.csv",
+    "model_provenance.csv",
+    "neural_vs_seasonal.csv",
+    "phase_all_models.csv",
+    "phase_matched_information_effects.csv",
+    "phase_with_biology.csv"
+  ],
+  "warnings": [
+    "Constructed interaction labels are expression-derived",
+    "Causal and original targets differ",
+    "DySAT and VGRNN are paper-objective ports",
+    "No author SM-TGNN run",
+    "Shared expression source across twelve static networks",
+    "GO annotations unavailable in ZIP"
+  ]
+}

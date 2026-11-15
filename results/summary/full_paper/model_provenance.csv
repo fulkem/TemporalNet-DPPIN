@@ -1,0 +1,8 @@
+model,backend,source,revision,author_numerical_parity,notes
+EvolveGCNH,author,IBM/EvolveGCN,90869062bbc98d56935e3d92e1d9b1b4c25be593,ENCODER_ONLY,Shared DPPIN decoder; method adaptation
+EvolveGCNO,author,IBM/EvolveGCN,90869062bbc98d56935e3d92e1d9b1b4c25be593,ENCODER_ONLY,Shared DPPIN decoder; method adaptation
+GConvGRU,author,torch_geometric_temporal,0.56.2,ENCODER_ONLY,Shared DPPIN decoder; method adaptation
+DySAT,paper_port,DySAT,777f290dcef38c28c390ba4642ce45621e7cedb4,NO,DySAT/VGRNN use adapted objective
+VGRNN,paper_port,VGRNN,352da1b63fe6ea1db18c7d512793a21e0d9a5bbb,NO,DySAT/VGRNN use adapted objective
+GATGRU,independent,temporalnet_custom,literature_v3_3.2_cycle_holdout_v1,COMPONENT_TEST_ONLY,Shared DPPIN decoder; method adaptation
+GCNGRU,independent,temporalnet_custom,literature_v3_3.2_cycle_holdout_v1,COMPONENT_TEST_ONLY,Shared DPPIN decoder; method adaptation

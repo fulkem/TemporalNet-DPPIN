@@ -1,0 +1,57 @@
+{
+  "version": "DPPIN figure code, 2026-11-05",
+  "files": {
+    ".gitignore": {
+      "sha256": "8b6730dd8b082be9b4853ee000d2a78eb1f543dcc2e1472030d31db0579572b8",
+      "bytes": 66
+    },
+    "README.md": {
+      "sha256": "fea752283d5d889cf10ed602012bfb4f5ea774628e85f6d7ae1bd60d0f28f0d8",
+      "bytes": 4996
+    },
+    "VERIFICATION_MANIFEST.json": {
+      "sha256": "fd648e3eb35afd83386ddbf201278fa7fb907a7175684f4cf5f2ae425ddee4c1",
+      "bytes": 1154
+    },
+    "code/main_result_figures.py": {
+      "sha256": "06d164aefc6f77c44313cf7a4224a580617bb905cdd2e66591666c7954e3f374",
+      "bytes": 13827
+    },
+    "code/record_environment.py": {
+      "sha256": "3a858f5292951bd06be655c4e1fe1d4ef30d57367b3a0c72567c8817138a9023",
+      "bytes": 1158
+    },
+    "code/revised_supplementary_figures.py": {
+      "sha256": "73d6cc82f23f1ad6d3a38453ba6b13122ad24b4d9e818c2b0e4da07ea6d3ffdb",
+      "bytes": 11579
+    },
+    "code/verify_reproduction.py": {
+      "sha256": "b5efbe3b343c0c4b6ac37133ff63584c71dee6c99ab204e0c68485395b469b3a",
+      "bytes": 8709
+    },
+    "data_inputs/go_degree_matched_enrichment.csv": {
+      "sha256": "71993f36c5d8244ba051fd30cb8679c56e6b81c5f6bf47ca160184b2a83cf91b",
+      "bytes": 1890749
+    },
+    "data_inputs/paired_edge_error_contrasts.csv": {
+      "sha256": "e77a9645879d7b58f36bc990c9ad04a53e1ac128e1c16442c4b8716507b23b9b",
+      "bytes": 884024
+    },
+    "data_inputs/transfer_detailed.csv": {
+      "sha256": "49a8085a8ba42bd13cfcdaf67a326ffbdacbef07ea5eeb724c737e61c562fd6c",
+      "bytes": 42346
+    },
+    "data_inputs/transfer_summary.csv": {
+      "sha256": "91d537fb0d337c7ca8e6cf48326796f4dbad4ec6deaa756e88b7212e742e5234",
+      "bytes": 5533
+    },
+    "requirements.txt": {
+      "sha256": "367bbefb60785e6c2404859185fc601903c1b2e04eebf3450f9709976b386e47",
+      "bytes": 40
+    },
+    "run_valar_figures.sh": {
+      "sha256": "72962b1f957edf28c4f5c3ee6adb72c85bb53353496c5fc7bf8d018059297164",
+      "bytes": 1568
+    }
+  }
+}

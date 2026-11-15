@@ -1,0 +1,33 @@
+{
+  "version": "DPPIN figure code, 2026-11-05",
+  "date": "2026-11-05",
+  "input_files": {
+    "transfer_summary.csv": {
+      "size_bytes": 5533,
+      "sha256": "91d537fb0d337c7ca8e6cf48326796f4dbad4ec6deaa756e88b7212e742e5234"
+    },
+    "transfer_detailed.csv": {
+      "size_bytes": 42346,
+      "sha256": "49a8085a8ba42bd13cfcdaf67a326ffbdacbef07ea5eeb724c737e61c562fd6c"
+    },
+    "go_degree_matched_enrichment.csv": {
+      "size_bytes": 1890749,
+      "sha256": "71993f36c5d8244ba051fd30cb8679c56e6b81c5f6bf47ca160184b2a83cf91b"
+    },
+    "paired_edge_error_contrasts.csv": {
+      "size_bytes": 884024,
+      "sha256": "e77a9645879d7b58f36bc990c9ad04a53e1ac128e1c16442c4b8716507b23b9b"
+    }
+  },
+  "tested_counts": {
+    "neural_main": 864,
+    "trained_controls": 648,
+    "seasonal_rules": 72,
+    "transfer_groups": 48,
+    "transfer_seed_rows": 144,
+    "go_tests": 9322,
+    "edge_error_records": 7776
+  },
+  "verification": "run_valar_figures.sh in directory mode, then verify_reproduction.py with --supp-dir and --paired-errors: PASS",
+  "summary": "Run-derived input tables and figure code; no AP values embedded in plotting code"
+}

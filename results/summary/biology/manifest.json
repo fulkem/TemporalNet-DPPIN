@@ -1,0 +1,8 @@
+{
+  "protocol": "cycle1_train_cycle2_validation_cycle3_test_v1",
+  "counts": {
+    "transitions": 1296,
+    "genes": 63315
+  },
+  "caveat": "Constructed expression-derived graph snapshots, NOT direct protein-binding evidence"
+}
